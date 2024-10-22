@@ -110,5 +110,6 @@ flowchart TD
 - **Notifikasi**: Pengguna akan menerima notifikasi jika ada perubahan atau revisi yang perlu dilakukan. Notifikasi ini akan muncul di dashboard pengguna.
 
 ## **5. Lampiran**
-- **Lampiran A**: [[Format Dataset JSON]]
-- **Lampiran B**: [[Mockup UI]]
+- [[Format Dataset JSON]]
+- [[Mockup UI]]
+- [[Dokumen Pengembangan]]
